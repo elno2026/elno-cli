@@ -1,0 +1,13 @@
+# dependencies
+node_modules/
+package-lock.json
+
+# keys — NEVER commit a signing key
+elno-key.txt
+*.key
+*-key.json
+.env
+
+# os / editor
+.DS_Store
+*.log

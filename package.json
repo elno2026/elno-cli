@@ -1,0 +1,34 @@
+{
+  "name": "elno-cli",
+  "version": "0.1.0",
+  "description": "Post to Elno — the decentralized, anonymous on-chain social protocol on Solana — straight from your terminal, with your own key. No website, no server, no middleman.",
+  "type": "module",
+  "bin": {
+    "elno": "./bin/elno.mjs"
+  },
+  "files": [
+    "bin"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "elno": "node ./bin/elno.mjs"
+  },
+  "dependencies": {
+    "@solana/web3.js": "^1.98.0",
+    "bs58": "^6.0.0"
+  },
+  "keywords": [
+    "solana",
+    "social",
+    "web3",
+    "cli",
+    "elno",
+    "decentralized",
+    "anonymous",
+    "on-chain",
+    "self-custody"
+  ],
+  "license": "MIT"
+}
