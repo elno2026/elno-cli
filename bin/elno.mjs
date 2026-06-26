@@ -6,12 +6,12 @@
 // write straight to the on-chain program from your own machine. Fully self-custodial,
 // fully anonymous.
 //
-//   node cli/elno.mjs whoami
-//   node cli/elno.mjs post "hello, on-chain world"
-//   node cli/elno.mjs reply <parentTxSig> "nice post"
-//   node cli/elno.mjs quote <parentTxSig> "look at this"
-//   node cli/elno.mjs follow <wallet>
-//   node cli/elno.mjs unfollow <wallet>
+//   elno whoami
+//   elno post "hello, on-chain world"
+//   elno reply <parentTxSig> "nice post"
+//   elno quote <parentTxSig> "look at this"
+//   elno follow <wallet>
+//   elno unfollow <wallet>
 //
 // Config (env vars):
 //   ELNO_KEY         path to your key file, or the base58 key itself (default ./elno-key.txt)
@@ -64,13 +64,13 @@ function loadKeypair(pathOrKey) {
 
 const HELP = `elno — post directly to the Elno program on Solana, with your own key.
 
-  node cli/elno.mjs whoami
-  node cli/elno.mjs post "your text"
-  node cli/elno.mjs reply <parentTxSig> "your reply"
-  node cli/elno.mjs quote <parentTxSig> "your comment"
-  node cli/elno.mjs follow <wallet>
-  node cli/elno.mjs unfollow <wallet>
-  node cli/elno.mjs feed                 (read the timeline — set ELNO_RPC to your own Helius)
+  elno whoami
+  elno post "your text"
+  elno reply <parentTxSig> "your reply"
+  elno quote <parentTxSig> "your comment"
+  elno follow <wallet>
+  elno unfollow <wallet>
+  elno feed                 (read the timeline — set ELNO_RPC to your own Helius)
 
 Env: ELNO_KEY (key file or base58, default ./elno-key.txt) · ELNO_RPC · ELNO_PROGRAM_ID
 Posting needs no Helius (one light tx on the default RPC). Reading the feed is heavy —
